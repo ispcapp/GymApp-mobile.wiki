@@ -1,0 +1,1 @@
+Diseño de activities: https://www.figma.com/design/OEZ40siSi47Oz1ziwFvFI1/GymApp-mobile?node-id=6-885&t=cJ1hLBXPsesxudEm-1
