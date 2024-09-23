@@ -1,5 +1,3 @@
-## Ceremonias de Scrum 🔄
-
 ## **Sprint 0**
 
 • Fecha de Cierre: 29/08/2024
