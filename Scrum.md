@@ -11,7 +11,7 @@ Se realizaron varias reuniones para coordinar el análisis y el diseño del proy
 ### 🔍 Review
 Se revisó el avance del proyecto basado en las historias de usuario definidas y se validó la correcta integración de las mismas en el repositorio. Se presentó la definición de las historias de usuario con sus criterios de aceptación y las tareas vinculantes. Además, se revisó la documentación IEEE 830 para asegurar que cubra los requisitos iniciales del proyecto. Se acordó avanzar con las actividades de la aplicación, que está basada en el modelo de negocio de un gimnasio, elegido en el módulo anterior de Web.
 
-### 📊 Retrospective
+### 🔄 Retrospective
 Se utilizó IdeaBoardz para identificar qué aspectos funcionaron bien y cuáles no. Se destacó la dificultad para coincidir en los horarios de las reuniones, lo que se mejorará en los próximos sprints. El equipo también reconoció la necesidad de optimizar la documentación y la colaboración en GitHub. En la reunión grupal, planteamos organizarnos con un único horario a las 23 hs para las próximas reuniones, ya que las consignas se resuelven en conjunto, favoreciendo la toma de decisiones.
 
 ## **Sprint 1**
@@ -26,5 +26,5 @@ Se realizaron reuniones periódicas para hacer seguimiento a las tareas asignada
 ### 🔍 Review
 Al final del Sprint, se revisaron las pantallas de la aplicación para garantizar que cumplan con los requisitos establecidos. Las capturas de las Activities se documentaron en el Anexo II del IEEE 830 y se grabó un video corto mostrando la navegabilidad básica.
 
-### 📊 Retrospective
+### 🔄 Retrospective
 En la retrospectiva, se reflexionó sobre las dificultades encontradas durante el Sprint 1, incluyendo el ajuste del modelo de base de datos y la posible integración de las APIs en Django, que se abordará si es necesario en el próximo sprint. Además, se destacó el buen trabajo en equipo y la mejora en la gestión del tiempo.
