@@ -1,4 +1,4 @@
-# Plan de Seguridad
+# Plan de Seguridad 🔒
 
 La ciberseguridad es crucial para proteger la integridad y la confidencialidad de los datos de nuestra aplicación móvil Gym App. 
 
@@ -7,7 +7,7 @@ Este documento detalla el **plan de seguridad** que implementaremos para mitigar
 Para acceder al plan de seguridad, por favor visita el siguiente enlace:
 [Plan de Seguridad Detallado](https://docs.google.com/document/d/1lKYuPByexZOsGMZwzJmBya_lMXHsovW-Vo0KTGB95Ys/edit?usp=sharing)
 
-# Autenticación con JWT
+# Autenticación con JWT 🔑
 
 La autenticación es un componente crucial para garantizar la seguridad de los datos y el control de acceso en nuestra aplicación móvil Gym App.
 En este proyecto elegimos implementar la **autenticación utilizando JWT (JSON Web Token)** por sus ventajas en eficiencia, seguridad y flexibilidad.
