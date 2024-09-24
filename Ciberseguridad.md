@@ -1,6 +1,6 @@
 # Plan de Seguridad 🔒
 
-Hemos diseñado un plan de seguridad para proteger los datos de Gym App, asegurando la integridad y confidencialidad de la información de nuestros usuarios, con medidas para mitigar riesgos y mantener una protección constante.
+Hemos diseñado un **plan de seguridad** para proteger los datos de Gym App, asegurando la integridad y confidencialidad de la información de nuestros usuarios, con medidas para mitigar riesgos y mantener una protección constante.
 
 Para acceder al plan de seguridad, por favor visita el siguiente enlace:
 [Plan de Seguridad Detallado](https://docs.google.com/document/d/1lKYuPByexZOsGMZwzJmBya_lMXHsovW-Vo0KTGB95Ys/edit?usp=sharing)
