@@ -7,8 +7,8 @@ Para acceder al plan de seguridad, por favor visita el siguiente enlace:
 
 # Autenticación con Auth0 🔑
 
-Hemos optado por **Auth0 para la autenticación** en Gym App debido a su simplicidad de implementación, protección robusta contra amenazas y capacidad para crecer con nuestra aplicación, ofreciendo una solución segura y eficiente para el control de acceso.
+Hemos optado por **JWT para la autenticación** en Gym App por su seguridad, escalabilidad y facilidad de integración. JWT permite un control de acceso seguro mediante tokens firmados, adaptándose al crecimiento de la aplicación sin dependencias externas.
 
 Para acceder al diseño y fundamentación detallada de la elección de Auth0 como método de autenticación, por favor visita el siguiente enlace: 
-[Diseño de autenticación con Auth0 y el fundamento de su elección](https://docs.google.com/document/d/1D-msf5vN72CtQf0r2c6e_D9UBqwpmvTIs865O9LrYUU/edit?usp=sharing)
+[Diseño de autenticación con JWT y el fundamento de su elección](https://docs.google.com/document/d/1U1VLaVYwnL6de50sLGAn-7NZ-FOMMKEChJ7I-rno2ag/edit?usp=sharing)
 
