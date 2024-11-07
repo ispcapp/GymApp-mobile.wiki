@@ -219,9 +219,8 @@ Ana Laura, Grosso.
 Maximiliano, Fernandez.
 Francisco Ignacio, Junco Lasagno
 
-Para finalizar, los que quedamos del equipo, el Sprint 2 se revisaron las funcionalidades integradas y se verificó que las operaciones CRUD estuvieran correctamente implementadas y funcionando en conjunto con la API REST. También se presentó el sistema de autenticación y autorización utilizando JWT, y se validó la seguridad de las peticiones. Se realiza un video con la demo de la aplicación,. Finalmente, se exportará el archivo .apk y se subirá al repositorio de GitHub.
-Al cierre del Sprint se revisaron las funcionalidades implementadas, especialmente la integración de la API REST y las operaciones CRUD. Se demostró el sistema de autenticación y autorización con JWT, validando la seguridad de las solicitudes. También se presenta un video demo de la aplicación donde se puede observar la navegabilidad y se subió el archivo .apk al repositorio de GitHub.
-A pesar de la reducción en el equipo se logró cumplir con los objetivos esenciales, aunque algunas tareas se quedaron pendientes como la automatización de algunos casos de prueba debido a la disminución sustancial del equipo.
+Para finalizar el Sprint 2 los que quedamos del equipo, se revisaron las funcionalidades integradas y se verificó que las operaciones CRUD estuvieran implementadas y funcionando en conjunto con la API REST. También se presentara el sistema de autenticación y autorización utilizando JWT, y se validaría la seguridad de las peticiones. Se realizara un video con la demo de la aplicación. Finalmente, luego se exportará el archivo .apk
+A pesar de la reducción en el equipo se logró cumplir con los objetivos esenciales, aunque algunas tareas quedaron pendientes como la automatización de algunos casos de prueba debido a la disminución sustancial del equipo entre otras.
 
 
 ### 🔄 Retrospective
