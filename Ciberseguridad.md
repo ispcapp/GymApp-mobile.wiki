@@ -22,10 +22,13 @@ Para acceder al documento, por favor visita el siguiente enlace: [Requerimientos
 
 Hemos implementado la autenticación en Gym App utilizando **JWT** (JSON Web Tokens), como se fundamentó en el Sprint 1, para asegurar el acceso seguro de los usuarios. Además, hemos desarrollado un sistema de **autorización basado en perfiles y permisos de usuario**, protegiendo así las rutas y funcionalidades específicas según los roles.
 
-Para más detalles sobre la elección y desarrollo de la autenticación y autorización, consulta el siguiente video: [Video de Autenticación con JWT en Gym App]().
+Para más detalles sobre la elección y desarrollo de la autenticación y autorización, consulta el siguiente video: [Nuestro video de Autenticación con JWT en Gym App]().
 
 # Interrelación Ciberseguridad y Testing 📋
 
 Hemos planificado casos de prueba de ciberseguridad para Gym App, asignando al menos un **caso de prueba** por cada integrante del equipo, basado en las políticas de seguridad definidas en el Sprint 1. Cada prueba está registrada en la plantilla de test case, con **asignación de frecuencias de ejecución y responsables** para su mantenimiento.
 
-Para ver los detalles de los casos de prueba de ciberseguridad, consulta la plantilla aquí: [Casos de Prueba de Seguridad en Gym App]()
+Para ver los detalles de los casos de prueba de ciberseguridad, consulta la plantilla aquí: [Casos de Prueba de Ciberseguridad en Gym App](https://docs.google.com/spreadsheets/d/1J-QCwN70HRD0WJ_1bebqsz7prq_YdcJoKWQB4l32-_E/edit?usp=sharing)
+
+Para visualizar las frecuencias y los responsables a cargo de dichos casos de prueba, puede consulta la plantilla aquí: [Frecuencias y Responsables de Casos de Prueba de Ciberseguridad en Gym App](https://docs.google.com/document/d/1FEi3sa2wPcdoUDdE1Pdomr5JrFn5QRSy6fKhKj0GWd8/edit?usp=sharing)
+
