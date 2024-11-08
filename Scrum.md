@@ -205,8 +205,10 @@ Francisco Ignacio, Junco Lasagno.
 Rocio, Avila.
 Axel Esteban, Bazan.
 
-Durante las reuniones periódicas que hicimos como equipo nuestras conversaciones se centraron principalmente en la integración de la API REST con la aplicación móvil y el ajuste del modelo de base de datos, también sobre hacer la implementación de seguridad que consideramos hacerlo con Auth0 que fue inicialmente nuestra elección pero al reflexionar que con el tiempo va a ser de pago entonces luego decidimos optar por otra alternativa que será la que vamos a implementar y es JWT. Después se habló de la planificación para la ejecución de los casos de pruebas de manera manual al igual que hacer algunos automatizados y de realizar las distintas consignas propuestas sobre Ciberseguridad 
-Sin embargo durante casi la finalización de este Sprint 2 cabe destacar que se produjo una disminución significativa en el equipo de desarrollo, lo que afectó la capacidad de completar todas las tareas como se había previsto ya que lo que había sido asignado a los miembros del equipo sucedio que no se realizaron en el tiempo correspondiente quedando tareas sin hacer o incompletas, por lo que eso nos retrasó bastante para cerrar en el plazo establecido dicho Sprint y teniendo que reelaborar la designación de tareas por lo que se alargamos la extensión del sprint buscando completar las consignas planteadas en un inicio. A pesar de que inicialmente éramos ocho miembros en el equipo, durante casi el final del desarrollo de este Sprint varios miembros dejaron el proyecto hasta quedar solamente cuatro integrantes activos trabajando todavía: Maximiliano Fernandez, Carlos Ferri Del Castillo, Ana Laura Grosso y Francisco Ignacio Junco Lasagno.
+Durante las reuniones periódicas que hicimos como equipo nuestras conversaciones se centraron principalmente en la integración de la API REST con la aplicación móvil y el ajuste del modelo de base de datos, también sobre hacer la implementación de seguridad que consideramos hacerlo con Auth0 que fue inicialmente nuestra elección pero al reflexionar que con el tiempo va a ser de pago entonces luego decidimos optar por otra alternativa que será la que vamos a implementar y es JWT. Después se habló de la planificación para la ejecución de los casos de pruebas de manera manual al igual que hacer algunos automatizados y de realizar las distintas consignas propuestas sobre Ciberseguridad. 
+
+Sin embargo durante casi la finalización de este Sprint 2, cabe destacar que se produjo una disminución significativa en el equipo de desarrollo lo que afectó la capacidad de completar todas las tareas como se habían previsto y que lo que se había asignado a los demás miembros ausentes del equipo sucede que no se realizaron en el tiempo correspondiente provocando así que quedaran tareas sin hacer o incompletas, por lo que eso nos retrasó bastante para cerrar en el plazo establecido del mencionado Sprint y teniendo que reelaborar la designación de tareas por lo que alargamos la extensión del sprint buscando completar las consignas planteadas en un comienzo. A pesar de que inicialmente éramos ocho miembros en el equipo, durante casi al final del desarrollo de este Sprint varios miembros dejaron el proyecto hasta quedar solamente cuatro integrantes activos trabajando todavía: Maximiliano Fernandez, Carlos Ferri Del Castillo, Ana Laura Grosso y Francisco Ignacio Junco Lasagno.
+
 A pesar de este desafío, el equipo que quedó logró mantener la planificación y realizar ajustes para cumplir con los objetivos establecidos en el Sprint, priorizando las tareas esenciales y adaptándose a la nueva estructura del equipo.
 
 
@@ -219,8 +221,8 @@ Ana Laura, Grosso.
 Maximiliano, Fernandez.
 Francisco Ignacio, Junco Lasagno
 
-Para finalizar el Sprint 2 los que quedamos del equipo, se revisaron las funcionalidades integradas y se verificó que las operaciones CRUD estuvieran implementadas y funcionando en conjunto con la API REST. También se presentara el sistema de autenticación y autorización utilizando JWT, y se validaría la seguridad de las peticiones. Se realizara un video con la demo de la aplicación. Finalmente, luego se exportará el archivo .apk
-A pesar de la reducción en el equipo se logró cumplir con los objetivos esenciales, aunque algunas tareas quedaron pendientes como la automatización de algunos casos de prueba debido a la disminución sustancial del equipo entre otras.
+Para finalizar este Sprint 2, se revisaron las funcionalidades que pudimos completar. También se presentara el sistema de autenticación y autorización utilizando JWT, y se validaría la seguridad de las peticiones. Se realizara un video con la demo de la aplicación. Finalmente, luego se exportará el archivo .apk
+A pesar de la reducción en el equipo se logró cumplir con algunos de los objetivos esenciales, aunque algunos de ellos quedaron pendientes y hubo tareas sin hacer como la automatización de algunos casos de prueba debido a la disminución sustancial del equipo.
 
 
 ### 🔄 Retrospective
@@ -248,7 +250,7 @@ Francisco Ignacio, Junco Lasagno
 
 **Plan de acción (mejora continua):**
 
-1. Estructura de pruebas automatizadas: Mejorar la planificación de las pruebas automatizadas para tener con antelación la configuración previa de las herramientas de pruebas automatizadas y así asegurar que las pruebas se ejecuten de manera eficiente durante el Sprint.
+1. Estructura de pruebas automatizadas: Mejorar la planificación como equipo para poder organizar las pruebas automatizadas, para tener la configuración previa de la herramienta de pruebas automatizadas y así asegurar que las pruebas se ejecuten de manera eficiente durante el plazo correspondiente al Sprint.
 2. Optimización del testing y desarrollo: Crear un flujo más coordinado entre el desarrollo de nuevas funcionalidades y la ejecución de los casos de pruebas, asegurando que las pruebas se realicen de manera continua a lo largo del Sprint.
 3. Actualización constante de la Wiki y GitHub: Mantener actualizada la Wiki y el repositorio de GitHub para facilitar el trabajo del equipo y para los futuros miembros que se incorporen
 
